@@ -1,0 +1,10 @@
+{
+  "shard_id": "2026-02/2026-02-17-05.shard",
+  "timestamp_start": "2026-02-17T05:41:12.913161Z",
+  "carry_over": {
+    "total_captured": 7043.718631579133,
+    "sealed": 7043.437231579133
+  },
+  "entries": [],
+  "verification": "MIGRATION_AUTO_GEN"
+}

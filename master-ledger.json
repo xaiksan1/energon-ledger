@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "description": "ADAM Sharded Ledger Master",
+  "balance_egn": 7043.718631579133,
+  "pending_seal_egn": 0.28139999999984866,
+  "total_captured_egn": 7043.718631579133,
+  "sealed_egn": 7043.437231579133,
+  "agent_count": 532,
+  "last_update": "2026-02-19T07:29:23.727868Z",
+  "active_shard": "2026-02/2026-02-19-07.shard"
+}
